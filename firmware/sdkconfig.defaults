@@ -1,0 +1,60 @@
+# sdkconfig.defaults — ESP32-C6 Smart LED Bulb baseline
+# REQ-FW-001 (FreeRTOS/ESP-IDF), REQ-SEC-002 (secure boot), REQ-SEC-003 (NVS enc)
+# Override individual settings in sdkconfig.defaults.debug for development builds.
+
+# Target
+CONFIG_IDF_TARGET="esp32c6"
+
+# Flash
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# OTA rollback — REQ-OTA-001 (5-minute health check window)
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+# CONFIG_BOOTLOADER_APP_ANTI_ROLLBACK disabled in dev (requires security version counter)
+
+# NVS encryption — REQ-SEC-003 (disabled in dev build; enable for production)
+CONFIG_NVS_ENCRYPTION=n
+
+# Secure Boot v2 — REQ-SEC-002
+# NOTE: Do NOT enable in dev builds without a signing key.
+# Enable via sdkconfig.production or CI pipeline only.
+# CONFIG_SECURE_BOOT=y
+# CONFIG_SECURE_BOOT_V2_ENABLED=y
+# CONFIG_SECURE_BOOT_SIGNING_KEY="secure_boot_signing_key.pem"
+
+# App rollback — debug interface locked in production (REQ-SEC-009)
+# CONFIG_SECURE_BOOT_JTAG_DISABLE=y  — enable for production builds
+
+# OpenThread (Thread 1.3) — REQ-CONN-004 (disabled in dev; enable with esp-matter SDK)
+CONFIG_OPENTHREAD_ENABLED=n
+
+# WiFi — REQ-CONN-001, REQ-CONN-002
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=n
+CONFIG_WPA_SUITE_B_192=n
+CONFIG_ESP_WIFI_ENHANCED_LIGHT_SLEEP=y
+
+# BLE — REQ-CONN-005 (disabled in dev; enable with esp-matter for BLE commissioning)
+CONFIG_BT_ENABLED=n
+
+# LEDC (PWM for LED channels) — REQ-ELEC-022
+CONFIG_LEDC_FADE_HIGH_SPEED_MODE=n
+
+# Power management — contributes to REQ-ELEC-006 (≤0.5W standby)
+CONFIG_PM_ENABLE=y
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
+
+# Logging — reduce in production builds
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+CONFIG_LOG_MAXIMUM_LEVEL_DEBUG=y
+
+# Stack/heap tuning
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+CONFIG_PTHREAD_TASK_STACK_SIZE_DEFAULT=6144
+
+# Firmware version string — REQ-FW-006
+# Set by build system via -DAPP_FIRMWARE_VERSION=x.y.z
+CONFIG_APP_PROJECT_VER_FROM_CONFIG=y
+CONFIG_APP_PROJECT_VER="0.1.0"

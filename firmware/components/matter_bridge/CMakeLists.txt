@@ -1,0 +1,14 @@
+idf_component_register(
+    SRCS
+        "src/matter_bridge.c"
+        "src/clusters/on_off.c"
+        "src/clusters/level_control.c"
+        "src/clusters/color_control.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        lighting_control
+        device_state
+        log
+        freertos
+)

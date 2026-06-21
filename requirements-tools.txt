@@ -1,0 +1,7 @@
+# Host-side Python tool dependencies
+# Used by tools/ scripts and pytest host tests
+
+cryptography>=41.0.0        # OTA manifest signing (ECDSA P-256) — gen_manifest.py
+pytest>=7.4.0               # Host-side unit test runner
+pytest-embedded>=1.8.0      # On-device integration tests via serial
+cJSON                        # Not a Python package — installed as part of ESP-IDF

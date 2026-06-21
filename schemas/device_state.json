@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Canonical source: docs/smart-led-bulb-spec.md §8.3 — DO NOT MODIFY independently. Update spec first, then update this file and re-derive device_state.h.",
+  "title": "SmartBulbState",
+  "type": "object",
+  "required": ["deviceId", "onOff", "brightness", "colorMode"],
+  "properties": {
+    "deviceId": {
+      "type": "string",
+      "description": "Unique device identifier (vendor serial or Matter Node ID mapping)"
+    },
+    "onOff": {
+      "type": "boolean"
+    },
+    "brightness": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "description": "Percent; 0 means dimmed floor, not mains-off"
+    },
+    "colorMode": {
+      "type": "string",
+      "enum": ["CCT", "RGB", "EFFECT"]
+    },
+    "colorTemperatureMireds": {
+      "type": "integer",
+      "minimum": 153,
+      "maximum": 370,
+      "description": "Mirek value; 153≈6500K, 370≈2700K, per Matter Color Control cluster convention"
+    },
+    "colorRGB": {
+      "type": "object",
+      "properties": {
+        "r": { "type": "integer", "minimum": 0, "maximum": 255 },
+        "g": { "type": "integer", "minimum": 0, "maximum": 255 },
+        "b": { "type": "integer", "minimum": 0, "maximum": 255 }
+      }
+    },
+    "effect": {
+      "type": ["string", "null"],
+      "description": "Active dynamic effect identifier, null if none"
+    },
+    "transitionTimeMs": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Requested transition duration for the state change"
+    },
+    "reachable": {
+      "type": "boolean",
+      "description": "Last-known network reachability"
+    },
+    "firmwareVersion": {
+      "type": "string"
+    },
+    "matterEnabled": {
+      "type": "boolean"
+    }
+  }
+}

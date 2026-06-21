@@ -1,0 +1,12 @@
+idf_component_register(
+    SRCS
+        "src/diagnostics.c"
+        "src/crash_log.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        nvs_flash
+        esp_system
+        log
+        freertos
+)

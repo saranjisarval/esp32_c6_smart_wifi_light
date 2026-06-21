@@ -1,0 +1,16 @@
+idf_component_register(
+    SRCS
+        "src/connectivity.c"
+        "src/wifi_manager.c"
+        "src/thread_manager.c"
+        "src/mdns_service.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        esp_wifi
+        esp_event
+        esp_netif
+        log
+        freertos
+        device_state
+)

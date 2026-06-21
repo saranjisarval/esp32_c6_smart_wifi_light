@@ -1,0 +1,13 @@
+idf_component_register(
+    SRCS
+        "src/secure_boot_config.c"
+        "src/nvs_encryption.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        nvs_flash
+        esp_partition
+        mbedtls
+        efuse
+        log
+)

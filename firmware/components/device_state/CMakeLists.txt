@@ -1,0 +1,11 @@
+idf_component_register(
+    SRCS
+        "src/device_state.c"
+        "src/nvs_persistence.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        nvs_flash
+        log
+        freertos
+)

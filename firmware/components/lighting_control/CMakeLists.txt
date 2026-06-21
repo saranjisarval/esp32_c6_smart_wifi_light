@@ -1,0 +1,18 @@
+idf_component_register(
+    SRCS
+        "src/lighting_control.c"
+        "src/dimming_curve.c"
+        "src/cct_mixer.c"
+        "src/rgb_mapper.c"
+        "src/scene_engine.c"
+    INCLUDE_DIRS
+        "include"
+    PRIV_INCLUDE_DIRS
+        "../../main"
+    REQUIRES
+        esp_driver_ledc
+        esp_timer
+        freertos
+        log
+        device_state
+)

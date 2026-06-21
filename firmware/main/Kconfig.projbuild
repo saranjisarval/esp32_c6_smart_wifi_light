@@ -1,0 +1,63 @@
+menu "Smart LED Bulb Application"
+
+    config APP_FIRMWARE_VERSION
+        string "Firmware version string"
+        default "0.1.0"
+        help
+            Semantic version (MAJOR.MINOR.PATCH) — REQ-FW-006.
+            Exposed via Matter Basic Information cluster SoftwareVersionString.
+
+    config LOCAL_API
+        bool "Enable local MQTT/HTTP API bridge (REQ-FW-030)"
+        default n
+        help
+            Enables the TLS-authenticated local network control API alongside Matter.
+            DEFERRED: implement after Matter-native control is stable.
+            Must use TLS 1.2+ — unencrypted local protocols are NOT acceptable (REQ-FW-030).
+
+    config ENERGY_METERING
+        bool "Enable energy metering (REQ-FW-040, COULD)"
+        default n
+        help
+            If enabled, reports instantaneous power (W) and cumulative energy (Wh/kWh)
+            via Matter Electrical Power/Energy Measurement clusters.
+            Requires hardware current sensing — not present on DevKit.
+
+    config LED_EFFECTS_LIBRARY
+        bool "Enable local effects library (REQ-FW-013)"
+        default y
+        help
+            On-device dynamic effects (candle flicker, colour loop, breathing, music sync stub)
+            computed locally without cloud/app streaming.
+
+    config OTA_SCHEDULED_WINDOW_START_HOUR
+        int "OTA scheduled update window start hour (local time, 0-23)"
+        default 2
+        range 0 23
+        help
+            OTA updates are scheduled between this hour and OTA_SCHEDULED_WINDOW_END_HOUR.
+            REQ-OTA-005: default 2am–5am local time.
+
+    config OTA_SCHEDULED_WINDOW_END_HOUR
+        int "OTA scheduled update window end hour (local time, 0-23)"
+        default 5
+        range 0 23
+        help
+            REQ-OTA-005: end of the preferred OTA update window.
+
+    config OTA_ROLLBACK_TIMEOUT_MS
+        int "OTA rollback watchdog timeout (ms)"
+        default 300000
+        help
+            If the new firmware image does not mark itself valid within this window after
+            boot, the bootloader rolls back to the previous image. REQ-OTA-001 recommends ≤5 min.
+            Default: 300000 ms = 5 minutes.
+
+    config MATTER_MULTI_FABRIC_MAX
+        int "Maximum number of Matter fabrics"
+        default 5
+        range 3 10
+        help
+            REQ-MATTER-004: minimum 5 simultaneous Matter fabrics (multi-admin).
+
+endmenu

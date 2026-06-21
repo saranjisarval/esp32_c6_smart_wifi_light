@@ -1,0 +1,169 @@
+req_id,priority,status,summary,impl_files
+REQ-APP-001,UNKNOWN,Not Implemented,| REQ-APP-001 | Platform support | MUST | iOS 16+ and Android 10+ (native or cro,
+REQ-APP-002,UNKNOWN,Not Implemented,| REQ-APP-002 | Commissioning flow | MUST | Guided in-app commissioning: BLE dis,
+REQ-APP-003,UNKNOWN,Not Implemented,| REQ-APP-003 | Core controls | MUST | On/off; brightness (0–100%); CCT slider (,
+REQ-APP-004,UNKNOWN,Implemented,| REQ-APP-004 | Scenes | MUST | Minimum 8 built-in scene presets (e.g. Relax; Fo,firmware/components/lighting_control/include/scene_engine.h; firmware/components/lighting_control/src/scene_engine.c
+REQ-APP-005,UNKNOWN,Not Implemented,| REQ-APP-005 | Scheduling | MUST | Time-based on/off and scene schedules; sunri,
+REQ-APP-006,UNKNOWN,Not Implemented,"| REQ-APP-006 | Group/room management | MUST | Logical grouping into ""Rooms"" and",
+REQ-APP-007,UNKNOWN,Not Implemented,| REQ-APP-007 | Firmware update UX | MUST | In-app OTA update notification; user,
+REQ-APP-008,UNKNOWN,Not Implemented,| REQ-APP-008 | Offline/local control | MUST | App MUST control bulbs over local,
+REQ-APP-009,UNKNOWN,Not Implemented,| REQ-APP-009 | Accessibility | SHOULD | WCAG 2.1 AA compliance for app UI (colo,
+REQ-APP-010,UNKNOWN,Not Implemented,| REQ-APP-010 | Energy/usage insights | COULD | Historical on-time and estimated,
+REQ-APP-011,UNKNOWN,Not Implemented,| REQ-APP-011 | Language | MUST | UK English at minimum; vendor to declare addit,
+REQ-CERT-001,UNKNOWN,Not Implemented,| REQ-CERT-001 | UKCA marking | MUST | UK Conformity Assessed marking is mandato,
+REQ-CERT-002,UNKNOWN,Not Implemented,| REQ-CERT-002 | Electrical Equipment (Safety) Regulations 2016 | MUST | UK impl,
+REQ-CERT-003,UNKNOWN,Not Implemented,| REQ-CERT-003 | Radio Equipment Regulations 2017 | MUST | UK implementation of ,
+REQ-CERT-004,UNKNOWN,Not Implemented,| REQ-CERT-004 | Electromagnetic Compatibility Regulations 2016 | MUST | Covers ,
+REQ-CERT-005,UNKNOWN,Not Implemented,| REQ-CERT-005 | RoHS (Restriction of Hazardous Substances) — UK SI 2012/3032 (a,
+REQ-CERT-006,UNKNOWN,Not Implemented,| REQ-CERT-006 | WEEE (Waste Electrical and Electronic Equipment) Regulations 20,
+REQ-CERT-007,UNKNOWN,Not Implemented,| REQ-CERT-007 | Packaging (Essential Requirements) Regulations | MUST | Packagi,
+REQ-CERT-008,UNKNOWN,Not Implemented,| REQ-CERT-008 | PSTI Act 2022 (Product Security and Telecommunications Infrastr,
+REQ-CERT-009,UNKNOWN,Not Implemented,| REQ-CERT-009 | UK Energy-Related Products (ErP) / lighting ecodesign regulatio,
+REQ-CERT-010,UNKNOWN,Not Implemented,| REQ-CERT-010 | BS EN IEC 62471 photobiological safety | MUST | As referenced i,
+REQ-CERT-011,UNKNOWN,Not Implemented,| REQ-CERT-011 | Plug/connector — N/A | N/A | Product is a lamp (E27 base); not ,
+REQ-CERT-020,UNKNOWN,Not Implemented,| REQ-CERT-020 | Matter certification (CSA) | MUST | Per Section 7.2 |,
+REQ-CERT-021,UNKNOWN,Not Implemented,| REQ-CERT-021 | Thread Group certification | MUST | Underlying Thread radio/sta,
+REQ-CERT-022,UNKNOWN,Not Implemented,| REQ-CERT-022 | Wi-Fi Alliance certification | SHOULD | Wi-Fi CERTIFIED logo pr,
+REQ-CERT-023,UNKNOWN,Not Implemented,"| REQ-CERT-023 | Apple ""Works with Apple Home"" / Google ""Works with Google Home""",
+REQ-CLOUD-001,UNKNOWN,Not Implemented,| REQ-CLOUD-001 | Data residency | MUST | User account data and device telemetry,
+REQ-CLOUD-002,UNKNOWN,Not Implemented,| REQ-CLOUD-002 | API availability | MUST | Cloud control API SHOULD target ≥99.,
+REQ-CLOUD-003,UNKNOWN,Not Implemented,| REQ-CLOUD-003 | API documentation | MUST | Vendor MUST provide REST and/or MQT,
+REQ-CLOUD-004,UNKNOWN,Not Implemented,| REQ-CLOUD-004 | Local-first architecture | SHOULD | Cloud SHOULD be used for r,
+REQ-CLOUD-005,UNKNOWN,Not Implemented,| REQ-CLOUD-005 | Telemetry minimisation | MUST | Cloud telemetry collection MUS,
+REQ-CLOUD-006,UNKNOWN,Not Implemented,| REQ-CLOUD-006 | Account deletion / data export | MUST | Support user-initiated,
+REQ-CONN-001,UNKNOWN,Implemented,| REQ-CONN-001 | WiFi standard | MUST | IEEE 802.11 b/g/n; 2.4 GHz only (5GHz no,firmware/main/main.c; firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/connectivity.c; firmware/components/connectivity/src/wifi_manager.c
+REQ-CONN-002,UNKNOWN,Implemented,| REQ-CONN-002 | WiFi security | MUST | WPA2-PSK (AES-CCMP) minimum; WPA3-Person,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/wifi_manager.c
+REQ-CONN-003,UNKNOWN,Implemented,| REQ-CONN-003 | WiFi channel support | MUST | Channels 1–13 (UK/EU 2.4GHz alloc,firmware/components/connectivity/src/wifi_manager.c
+REQ-CONN-004,UNKNOWN,Implemented,| REQ-CONN-004 | Thread radio | MUST | IEEE 802.15.4-2006 compatible radio; Thre,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/connectivity.c; firmware/components/connectivity/src/thread_manager.c
+REQ-CONN-005,UNKNOWN,Implemented,| REQ-CONN-005 | Bluetooth Low Energy | MUST | BLE 4.2 minimum; BLE 5.0+ preferr,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/connectivity.c
+REQ-CONN-006,UNKNOWN,Implemented,| REQ-CONN-006 | RF coexistence | MUST | Documented coexistence scheme for simul,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/wifi_manager.c
+REQ-CONN-007,UNKNOWN,Implemented,| REQ-CONN-007 | WiFi range/sensitivity | SHOULD | Reliable connection (≤1% pack,firmware/components/connectivity/src/wifi_manager.c
+REQ-CONN-008,UNKNOWN,Implemented,| REQ-CONN-008 | Roaming | SHOULD | Support 802.11 roaming between APs of the sa,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/connectivity.c; firmware/components/connectivity/src/wifi_manager.c
+REQ-CONN-009,UNKNOWN,Implemented,| REQ-CONN-009 | IPv6 | MUST | Full IPv6 support including SLAAC and Thread's re,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/connectivity.c; firmware/components/connectivity/src/thread_manager.c
+REQ-CONN-010,UNKNOWN,Implemented,| REQ-CONN-010 | Network loss behaviour | MUST | On WiFi/Thread network loss; bu,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/connectivity.c; firmware/components/connectivity/src/wifi_manager.c; firmware/components/connectivity/src/thread_manager.c
+REQ-ECO-001,UNKNOWN,Not Implemented,| REQ-ECO-001 | Amazon Alexa | MUST | Certified via Matter (native); vendor SHOU,
+REQ-ECO-002,UNKNOWN,Not Implemented,| REQ-ECO-002 | Google Home | MUST | Certified via Matter (native); vendor SHOUL,
+REQ-ECO-003,UNKNOWN,Not Implemented,| REQ-ECO-003 | Apple Home | MUST | Certified via Matter (native) — this is the ,
+REQ-ECO-004,UNKNOWN,Not Implemented,| REQ-ECO-004 | Samsung SmartThings | SHOULD | Via Matter (native) |,
+REQ-ECO-005,UNKNOWN,Not Implemented,| REQ-ECO-005 | IFTTT or equivalent automation platform | COULD | Optional; vend,
+REQ-ELEC-001,UNKNOWN,Not Implemented,| REQ-ELEC-001 | Input voltage range | MUST | 220–240 VAC; 50 Hz (UK mains nomin,
+REQ-ELEC-002,UNKNOWN,Not Implemented,| REQ-ELEC-002 | Input voltage operating range | MUST | Full rated performance a,
+REQ-ELEC-003,UNKNOWN,Not Implemented,| REQ-ELEC-003 | Inrush current | MUST | ≤ 30A peak (cold start; per IEC 61000-3,
+REQ-ELEC-004,UNKNOWN,Not Implemented,| REQ-ELEC-004 | Power factor | MUST | ≥ 0.9 at full rated output; 230VAC; 25°C ,
+REQ-ELEC-005,UNKNOWN,Not Implemented,| REQ-ELEC-005 | Total Harmonic Distortion (THD) | MUST | ≤ 20% at full rated ou,
+REQ-ELEC-006,UNKNOWN,Not Implemented,| REQ-ELEC-006 | Standby power consumption (network connected; light off) | MUST,
+REQ-ELEC-007,UNKNOWN,Not Implemented,| REQ-ELEC-007 | Standby power consumption (light off; WiFi/Thread idle; no acti,
+REQ-ELEC-008,UNKNOWN,Not Implemented,| REQ-ELEC-008 | Rated input power (full white output) | MUST | 9.0–10.0 W |,
+REQ-ELEC-009,UNKNOWN,Not Implemented,| REQ-ELEC-009 | Rated input power (full RGB saturated colour) | SHOULD | Vendor,
+REQ-ELEC-010,UNKNOWN,Implemented,| REQ-ELEC-010 | Flicker | MUST | Flicker percentage ≤ 3% and SVM (Stroboscopic ,firmware/components/lighting_control/include/lighting_control.h
+REQ-ELEC-011,UNKNOWN,Implemented,| REQ-ELEC-011 | Dimming range | MUST | 1%–100% perceptible smooth dimming; no v,firmware/main/app_config.h; firmware/components/lighting_control/test/test_dimming_curve.c; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/include/dimming_curve.h; firmware/components/lighting_control/src/dimming_curve.c
+REQ-ELEC-012,UNKNOWN,Not Implemented,| REQ-ELEC-012 | Surge protection | MUST | Withstand 1kV differential / 2kV comm,
+REQ-ELEC-013,UNKNOWN,Not Implemented,| REQ-ELEC-013 | Electrical isolation | MUST | SELV-compliant secondary circuit ,
+REQ-ELEC-014,UNKNOWN,Not Implemented,- Every requirement is tagged with a stable **Requirement ID** in the format `RE,
+REQ-ELEC-015,UNKNOWN,Not Implemented,| REQ-ELEC-015 | Mains frequency tolerance | MUST | Stable operation 47–53 Hz |,
+REQ-ELEC-020,UNKNOWN,Implemented,| REQ-ELEC-020 | Channel architecture | MUST | Minimum 5-channel: Red; Green; Bl,firmware/main/app_config.h
+REQ-ELEC-021,UNKNOWN,Not Implemented,| REQ-ELEC-021 | Driver topology | MUST | Constant-current; multi-channel PWM or,
+REQ-ELEC-022,UNKNOWN,Implemented,| REQ-ELEC-022 | PWM dimming frequency | MUST | ≥ 1000 Hz per channel to avoid v,firmware/main/app_config.h; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/src/lighting_control.c
+REQ-ELEC-023,UNKNOWN,Implemented,| REQ-ELEC-023 | Colour mixing control | MUST | Independent 8-bit minimum (16-bi,firmware/main/app_config.h; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/include/rgb_mapper.h; firmware/components/lighting_control/src/rgb_mapper.c
+REQ-ELEC-024,UNKNOWN,Not Implemented,| REQ-ELEC-024 | LED engine binning | SHOULD | LEDs binned for colour/lumen cons,
+REQ-ELEC-025,UNKNOWN,Not Implemented,| REQ-ELEC-025 | Driver efficiency | MUST | ≥ 85% driver efficiency at full whit,
+REQ-ELEC-026,UNKNOWN,Not Implemented,| REQ-ELEC-026 | Power line communication | WON'T — this phase | No power-line/D,
+REQ-FW-001,UNKNOWN,Not Implemented,| REQ-FW-001 | Real-time operating system | MUST | Vendor to specify RTOS (e.g. ,
+REQ-FW-002,UNKNOWN,Not Implemented,| REQ-FW-002 | Matter SDK | MUST | Implementation based on the open-source Conne,
+REQ-FW-003,UNKNOWN,Implemented,| REQ-FW-003 | Modular architecture | MUST | Firmware MUST separate concerns int,firmware/main/main.c
+REQ-FW-004,UNKNOWN,Not Implemented,| REQ-FW-004 | Source code delivery | MUST | Vendor MUST deliver full firmware s,
+REQ-FW-005,UNKNOWN,Not Implemented,| REQ-FW-005 | Coding standard | SHOULD | C/C++ firmware code SHOULD follow MISR,
+REQ-FW-006,UNKNOWN,Not Implemented,| REQ-FW-006 | Version control & traceability | MUST | Firmware MUST carry a sem,
+REQ-FW-010,UNKNOWN,Implemented,| REQ-FW-010 | Dimming curve | MUST | Logarithmic (perceptually linear; per CIE ,firmware/main/main.c; firmware/components/matter_bridge/src/clusters/level_control.c; firmware/components/lighting_control/test/test_dimming_curve.c; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/include/dimming_curve.h; firmware/components/lighting_control/src/dimming_curve.c; firmware/components/lighting_control/src/lighting_control.c
+REQ-FW-011,UNKNOWN,Implemented,| REQ-FW-011 | Colour transition smoothing | MUST | Linear interpolation (or bet,firmware/components/matter_bridge/src/clusters/level_control.c; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/src/lighting_control.c
+REQ-FW-012,UNKNOWN,Implemented,| REQ-FW-012 | Power-on state behaviour | MUST | Configurable power-on behaviour,firmware/main/main.c; firmware/components/matter_bridge/src/clusters/on_off.c; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/src/lighting_control.c; firmware/components/device_state/include/device_state.h; firmware/components/device_state/src/device_state.c; firmware/components/device_state/src/nvs_persistence.c
+REQ-FW-013,UNKNOWN,Implemented,| REQ-FW-013 | Local effects library | SHOULD | On-device dynamic effects (e.g. ,firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/include/scene_engine.h; firmware/components/lighting_control/src/scene_engine.c
+REQ-FW-014,UNKNOWN,Implemented,| REQ-FW-014 | Identify behaviour | MUST | Support Matter `Identify` cluster com,firmware/main/app_config.h; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/src/lighting_control.c
+REQ-FW-020,UNKNOWN,Implemented,| REQ-FW-020 | Diagnostic data | MUST | Support Matter General Diagnostics and S,firmware/main/main.c; firmware/components/diagnostics/include/diagnostics.h; firmware/components/diagnostics/src/diagnostics.c
+REQ-FW-021,UNKNOWN,Implemented,| REQ-FW-021 | Crash reporting | SHOULD | On-device crash/watchdog reset logging,firmware/components/diagnostics/include/crash_log.h; firmware/components/diagnostics/include/diagnostics.h; firmware/components/diagnostics/src/diagnostics.c; firmware/components/diagnostics/src/crash_log.c
+REQ-FW-022,UNKNOWN,Implemented,| REQ-FW-022 | Factory reset | MUST | Physical or app/Matter-commanded factory r,firmware/components/device_state/include/device_state.h; firmware/components/device_state/src/device_state.c; firmware/components/diagnostics/include/diagnostics.h; firmware/components/diagnostics/src/diagnostics.c
+REQ-FW-030,UNKNOWN,Not Implemented,| REQ-FW-030 | Local API | SHOULD | If a proprietary local control protocol is i,
+REQ-FW-031,UNKNOWN,Implemented,| REQ-FW-031 | mDNS/Bonjour discovery | SHOULD | Devices SHOULD advertise via mD,firmware/components/connectivity/include/connectivity.h; firmware/components/connectivity/src/mdns_service.c; firmware/components/connectivity/src/connectivity.c
+REQ-FW-040,UNKNOWN,Not Implemented,| REQ-FW-040 | Power metering | COULD | If implemented; report instantaneous pow,
+REQ-IFACE-001,UNKNOWN,Not Implemented,| REQ-IFACE-001 | E27 thread compliance | MUST | Compliant with BS EN 60238 lamp,
+REQ-IFACE-002,UNKNOWN,Not Implemented,| REQ-IFACE-002 | Compatibility with dimmer switches | MUST NOT REQUIRE | Produc,
+REQ-IFACE-003,UNKNOWN,Not Implemented,| REQ-IFACE-003 | Multi-gang/multi-lamp circuits | SHOULD | No adverse interacti,
+REQ-IFACE-004,UNKNOWN,Not Implemented,| REQ-IFACE-004 | Enclosed fitting compatibility | MUST | Rated for use in fully,
+REQ-MATTER-001,UNKNOWN,Implemented,| REQ-MATTER-001 | Matter certification | MUST | Certified by Connectivity Stand,firmware/main/main.c; firmware/components/matter_bridge/include/matter_bridge.h; firmware/components/matter_bridge/src/matter_bridge.c
+REQ-MATTER-002,UNKNOWN,Implemented,| REQ-MATTER-002 | Matter specification version | MUST | Matter 1.4 minimum at t,firmware/components/matter_bridge/include/matter_bridge.h; firmware/components/matter_bridge/src/matter_bridge.c
+REQ-MATTER-003,UNKNOWN,Not Implemented,| REQ-MATTER-003 | Thread Border Router dependency | MUST NOT | Product MUST fun,
+REQ-MATTER-004,UNKNOWN,Implemented,| REQ-MATTER-004 | Multi-fabric support | MUST | Support Matter multi-admin / mu,firmware/components/matter_bridge/include/matter_bridge.h; firmware/components/matter_bridge/src/matter_bridge.c
+REQ-MATTER-005,UNKNOWN,Not Implemented,| REQ-MATTER-005 | Commissioning method | MUST | QR code + manual pairing code p,
+REQ-MATTER-006,UNKNOWN,Implemented,| REQ-MATTER-006 | Matter clusters required | MUST | On/Off (0x0006); Level Cont,firmware/main/app_config.h; firmware/components/matter_bridge/include/matter_bridge.h; firmware/components/matter_bridge/src/matter_bridge.c; firmware/components/matter_bridge/src/clusters/color_control.c; firmware/components/matter_bridge/src/clusters/level_control.c; firmware/components/matter_bridge/src/clusters/on_off.c; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/src/rgb_mapper.c; firmware/components/lighting_control/src/lighting_control.c
+REQ-MATTER-007,UNKNOWN,Implemented,| REQ-MATTER-007 | Non-Matter (proprietary) fallback mode | SHOULD | Vendor's ow,firmware/components/matter_bridge/src/matter_bridge.c
+REQ-MATTER-008,UNKNOWN,Implemented,| REQ-MATTER-008 | Matter PASE/CASE security | MUST | Implement Matter-mandated ,firmware/components/matter_bridge/include/matter_bridge.h
+REQ-MATTER-009,UNKNOWN,Implemented,| REQ-MATTER-009 | Device Attestation Certificate (DAC) | MUST | Vendor MUST obt,firmware/components/matter_bridge/include/matter_bridge.h; firmware/components/matter_bridge/src/matter_bridge.c
+REQ-MECH-001,UNKNOWN,Not Implemented,| REQ-MECH-001 | Bulb shape | MUST | A60 (A19 in US nomenclature) per IEC 60064 ,
+REQ-MECH-002,UNKNOWN,Not Implemented,| REQ-MECH-002 | Cap/base type | MUST | E27 (Edison Screw 27mm) per IEC 60061-1 ,
+REQ-MECH-003,UNKNOWN,Not Implemented,| REQ-MECH-003 | Maximum overall length | MUST | ≤ 120 mm |,
+REQ-MECH-004,UNKNOWN,Not Implemented,| REQ-MECH-004 | Maximum diameter | MUST | ≤ 61 mm at widest point |,
+REQ-MECH-005,UNKNOWN,Not Implemented,| REQ-MECH-005 | Net weight | SHOULD | ≤ 110 g (excludes packaging) |,
+REQ-MECH-006,UNKNOWN,Not Implemented,| REQ-MECH-006 | Housing material | MUST | Flame-retardant polycarbonate (UL94 V,
+REQ-MECH-007,UNKNOWN,Not Implemented,| REQ-MECH-007 | Orientation | SHOULD | Suitable for base-up; base-down; and hor,
+REQ-MECH-008,UNKNOWN,Not Implemented,| REQ-MECH-008 | Ingress protection | MUST | IP20 minimum (indoor; dry location ,
+REQ-MECH-009,UNKNOWN,Not Implemented,| REQ-MECH-009 | Mechanical shock/vibration | SHOULD | Withstand transport per I,
+REQ-MECH-010,UNKNOWN,Not Implemented,| REQ-MECH-010 | Colour of housing | MUST | Matte white (RAL 9003 or close equiv,
+REQ-MECH-011,UNKNOWN,Not Implemented,| REQ-MECH-011 | Markings | MUST | Permanent; non-removable marking with: manufa,
+REQ-OTA-001,UNKNOWN,Implemented,| REQ-OTA-001 | Update mechanism | MUST | Dual-bank (A/B) firmware image storage,firmware/main/main.c; firmware/components/ota_manager/include/ota_manager.h; firmware/components/ota_manager/src/ota_manager.c
+REQ-OTA-002,UNKNOWN,Implemented,| REQ-OTA-002 | Update transport | MUST | Support Matter OTA Software Update Req,firmware/components/ota_manager/include/ota_manager.h; firmware/components/ota_manager/src/ota_manager.c
+REQ-OTA-003,UNKNOWN,Implemented,| REQ-OTA-003 | Image signing | MUST | All firmware images MUST be cryptographic,firmware/components/ota_manager/include/ota_manager.h; firmware/components/ota_manager/src/manifest_parser.c; firmware/components/ota_manager/src/ota_manager.c
+REQ-OTA-004,UNKNOWN,Implemented,| REQ-OTA-004 | Update atomicity | MUST | Power loss or network loss at any poin,firmware/components/ota_manager/include/ota_manager.h; firmware/components/ota_manager/src/ota_manager.c
+REQ-OTA-005,UNKNOWN,Implemented,| REQ-OTA-005 | Update during active use | SHOULD | Updates SHOULD be scheduled ,firmware/components/ota_manager/include/ota_manager.h; firmware/components/ota_manager/src/ota_scheduler.c; firmware/components/ota_manager/src/ota_manager.c
+REQ-OTA-006,UNKNOWN,Implemented,| REQ-OTA-006 | Update manifest format | MUST | Machine-readable manifest (JSON ,firmware/components/ota_manager/include/ota_manager.h; firmware/components/ota_manager/src/manifest_parser.c
+REQ-OTA-007,UNKNOWN,Not Implemented,| REQ-OTA-007 | Staged rollout support | SHOULD | Cloud OTA distribution SHOULD ,
+REQ-OTA-008,UNKNOWN,Implemented,| REQ-OTA-008 | Minimum support window | MUST | Vendor MUST commit to a minimum ,firmware/components/ota_manager/include/ota_manager.h
+REQ-PHOT-001,UNKNOWN,Not Implemented,| REQ-PHOT-001 | Luminous flux (white; full output) | MUST | 800–900 lm @ 2700K;,
+REQ-PHOT-002,UNKNOWN,Not Implemented,| REQ-PHOT-002 | Luminous flux (white; full output; cool white 6500K) | SHOULD |,
+REQ-PHOT-003,UNKNOWN,Not Implemented,| REQ-PHOT-003 | Luminous efficacy | MUST | ≥ 90 lm/W at full white rated output,
+REQ-PHOT-004,UNKNOWN,Implemented,| REQ-PHOT-004 | Correlated Colour Temperature (CCT) range | MUST | Tunable 2700,firmware/main/app_config.h; firmware/components/matter_bridge/src/clusters/color_control.c; firmware/components/lighting_control/test/test_cct_mixer.c; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/include/cct_mixer.h; firmware/components/lighting_control/src/cct_mixer.c; firmware/components/lighting_control/src/lighting_control.c
+REQ-PHOT-005,UNKNOWN,Implemented,| REQ-PHOT-005 | CCT accuracy | MUST | ±200K of target CCT across range; measure,firmware/components/lighting_control/test/test_cct_mixer.c; firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/include/cct_mixer.h; firmware/components/lighting_control/src/cct_mixer.c
+REQ-PHOT-006,UNKNOWN,Not Implemented,| REQ-PHOT-006 | Colour Rendering Index (CRI/Ra) | MUST | Ra ≥ 90 in white modes,
+REQ-PHOT-007,UNKNOWN,Not Implemented,| REQ-PHOT-007 | R9 (saturated red rendering) | SHOULD | R9 ≥ 50 |,
+REQ-PHOT-008,UNKNOWN,Implemented,| REQ-PHOT-008 | RGB colour gamut | MUST | Capable of producing minimum 16 milli,firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/include/rgb_mapper.h; firmware/components/lighting_control/src/rgb_mapper.c; firmware/components/lighting_control/src/lighting_control.c
+REQ-PHOT-009,UNKNOWN,Not Implemented,| REQ-PHOT-009 | Colour consistency (white) | MUST | Within 3-step MacAdam ellip,
+REQ-PHOT-010,UNKNOWN,Not Implemented,| REQ-PHOT-010 | Beam angle | MUST | ≥ 270° omnidirectional (A60 standard omnidi,
+REQ-PHOT-011,UNKNOWN,Not Implemented,| REQ-PHOT-011 | Lumen maintenance (L70) | MUST | ≥ 25;000 hours to L70 (per IEC,
+REQ-PHOT-012,UNKNOWN,Not Implemented,| REQ-PHOT-012 | Rated lifetime | MUST | ≥ 15;000 hours (full operational lamp l,
+REQ-PHOT-013,UNKNOWN,Not Implemented,| REQ-PHOT-013 | Switching cycle endurance | MUST | ≥ 15;000 ON/OFF switching cy,
+REQ-PHOT-014,UNKNOWN,Implemented,| REQ-PHOT-014 | Warm-up / response time | MUST | ≥ 95% of rated lumen output wi,firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/src/lighting_control.c
+REQ-PHOT-015,UNKNOWN,Implemented,| REQ-PHOT-015 | Stroboscopic/flicker at colour transitions | MUST | No visible ,firmware/components/lighting_control/include/lighting_control.h; firmware/components/lighting_control/src/lighting_control.c
+REQ-PHOT-016,UNKNOWN,Not Implemented,| REQ-PHOT-016 | Photobiological safety | MUST | Risk Group RG0 (Exempt) or RG1 ,
+REQ-PKG-001,UNKNOWN,Not Implemented,| REQ-PKG-001 | Retail packaging | MUST | Recyclable/FSC-certified cardboard pac,
+REQ-PKG-002,UNKNOWN,Not Implemented,| REQ-PKG-002 | On-pack information | MUST | Electrical ratings; UKCA mark; WEEE,
+REQ-PKG-003,UNKNOWN,Not Implemented,| REQ-PKG-003 | In-box contents | MUST | Bulb unit; quick-start guide (UK Englis,
+REQ-PKG-004,UNKNOWN,Not Implemented,| REQ-PKG-004 | Carton/master packing | MUST | Vendor to propose standard inner/,
+REQ-PKG-005,UNKNOWN,Not Implemented,| REQ-PKG-005 | Privacy/data notice | MUST | QR code or URL on packaging linking,
+REQ-PKG-006,UNKNOWN,Not Implemented,| REQ-PKG-006 | Environmental — packaging materials | SHOULD | Avoid single-use ,
+REQ-QA-001,UNKNOWN,Not Implemented,| REQ-QA-001 | Incoming/in-process/final QC | MUST | Vendor to provide their sta,
+REQ-QA-002,UNKNOWN,Not Implemented,| REQ-QA-002 | AQL sampling | MUST | Outgoing quality MUST meet AQL 1.0 (major d,
+REQ-QA-003,UNKNOWN,Not Implemented,| REQ-QA-003 | Burn-in / run-in test | SHOULD | Vendor to state standard burn-in,
+REQ-QA-004,UNKNOWN,Not Implemented,| REQ-QA-004 | Reliability test reports | MUST | Vendor MUST supply; on request:,
+REQ-QA-005,UNKNOWN,Not Implemented,| REQ-QA-005 | Return/failure rate target | SHOULD | Vendor to declare expected ,
+REQ-QA-006,UNKNOWN,Not Implemented,| REQ-QA-006 | Firmware test coverage | SHOULD | Vendor to declare unit/integrat,
+REQ-QA-007,UNKNOWN,Not Implemented,| REQ-QA-007 | Interoperability testing | MUST | Vendor MUST test against at min,
+REQ-SEC-001,UNKNOWN,Not Implemented,| REQ-SEC-001 | No universal default passwords | MUST | Product MUST NOT ship wi,
+REQ-SEC-002,UNKNOWN,Implemented,| REQ-SEC-002 | Secure boot | MUST | SoC/MCU MUST support secure boot with hardw,firmware/main/main.c; firmware/components/security/include/security.h; firmware/components/security/src/secure_boot_config.c
+REQ-SEC-003,UNKNOWN,Implemented,| REQ-SEC-003 | Secure credential storage | MUST | WiFi credentials; Matter oper,firmware/main/main.c; firmware/components/device_state/src/nvs_persistence.c; firmware/components/security/include/security.h; firmware/components/security/src/nvs_encryption.c
+REQ-SEC-004,UNKNOWN,Not Implemented,| REQ-SEC-004 | Unique device identity | MUST | Each unit MUST have a unique; im,
+REQ-SEC-005,UNKNOWN,Not Implemented,| REQ-SEC-005 | Transport encryption | MUST | All cloud communications MUST use ,
+REQ-SEC-006,UNKNOWN,Not Implemented,| REQ-SEC-006 | Vulnerability disclosure | MUST | Vendor MUST publish and mainta,
+REQ-SEC-007,UNKNOWN,Not Implemented,| REQ-SEC-007 | Security update commitment | MUST | Vendor MUST state; in writin,
+REQ-SEC-008,UNKNOWN,Not Implemented,| REQ-SEC-008 | Penetration testing | SHOULD | Vendor SHOULD provide a third-par,
+REQ-SEC-009,UNKNOWN,Implemented,| REQ-SEC-009 | Debug interface lockdown | MUST | Any UART/JTAG/SWD debug interf,firmware/components/security/include/security.h; firmware/components/security/src/secure_boot_config.c
+REQ-SEC-010,UNKNOWN,Not Implemented,| REQ-SEC-010 | Rate limiting / brute-force protection | MUST | Cloud authentica,
+REQ-SEC-011,UNKNOWN,Not Implemented,| REQ-SEC-011 | Personal data minimisation in telemetry | MUST | Telemetry MUST ,
+REQ-SUP-001,UNKNOWN,Not Implemented,| REQ-SUP-001 | Product warranty | MUST | Minimum 2-year consumer warranty per U,
+REQ-SUP-002,UNKNOWN,Not Implemented,| REQ-SUP-002 | Firmware/security support window | MUST | Minimum 5 years from l,
+REQ-SUP-003,UNKNOWN,Not Implemented,| REQ-SUP-003 | Technical documentation deliverables | MUST | Full hardware sche,
+REQ-SUP-004,UNKNOWN,Not Implemented,| REQ-SUP-004 | End-of-life / discontinuation policy | SHOULD | Vendor to state ,
+REQ-THERM-001,UNKNOWN,Not Implemented,| REQ-THERM-001 | Maximum LED junction temperature | MUST | Per LED manufacturer,
+REQ-THERM-002,UNKNOWN,Not Implemented,| REQ-THERM-002 | Maximum case/housing surface temperature | MUST | ≤ 90°C at ho,
+REQ-THERM-003,UNKNOWN,Not Implemented,| REQ-THERM-003 | Ambient operating temperature range | MUST | 0°C to 40°C ambie,
+REQ-THERM-004,UNKNOWN,Not Implemented,| REQ-THERM-004 | Thermal management method | MUST | Vendor to specify (e.g. alu,
+REQ-THERM-005,UNKNOWN,Not Implemented,| REQ-THERM-005 | Driver component derating | MUST | All electrolytic capacitors,
+REQ-THERM-006,UNKNOWN,Not Implemented,| REQ-THERM-006 | Thermal cycling endurance | SHOULD | No mechanical or electric,

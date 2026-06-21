@@ -1,0 +1,52 @@
+Command: cmake -G Ninja -B /Users/saravanakumar/Documents/esp32_c6_wifi_light/firmware/build -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/saravanakumar/.espressif/python_env/idf6.0_py3.13_env/bin/python -DESP_PLATFORM=1 -DIDF_TARGET=esp32c6 -DCCACHE_ENABLE=False /Users/saravanakumar/Documents/esp32_c6_wifi_light/firmware
+CMake Warning at CMakeLists.txt:13 (message):
+  ESP_MATTER_PATH not set — building without Matter SDK (stub mode).
+
+
+Loading defaults file /Users/saravanakumar/Documents/esp32_c6_wifi_light/firmware/sdkconfig.defaults...
+info: /var/folders/t8/zz_lx8kj3nnd96q9v847k00m0000gn/T/kconfgen_tmp9xgxd63l:36 CONFIG_WPA_SUITE_B_192 was replaced with CONFIG_ESP_WIFI_SUITE_B_192
+warning: unknown kconfig symbol 'LEDC_FADE_HIGH_SPEED_MODE' assigned to 'n' in /Users/saravanakumar/Documents/esp32_c6_wifi_light/firmware/sdkconfig.defaults
+Configuration Report                                                            
+ ────────────────────────────────────────────────────────────────────────────── 
+   Parser Version: 1                                                            
+   Verbosity: default                                                           
+   Defaults policy: sdkconfig                                                   
+   Status: Finished with notifications                                          
+                                                                                
+  Miscellaneous                                                                 
+   ──────────────────────────────────────────────────────────────────────────   
+    * BT_NIMBLE_MESH_PROVISIONER (defined at                                    
+    /Users/saravanakumar/.espressif/v6.0/esp-idf/components/bt/host/nimble/…    
+    'default 0' is not a valid bool value (only 'y' and 'n' are allowed).       
+    Value is treated as 'n'.                                                    
+    * FATFS_PRINT_LLI (defined at                                               
+    /Users/saravanakumar/.espressif/v6.0/esp-idf/components/fatfs/Kconfig:2…    
+    'default 0' is not a valid bool value (only 'y' and 'n' are allowed).       
+    Value is treated as 'n'.                                                    
+    * FATFS_PRINT_FLOAT (defined at                                             
+    /Users/saravanakumar/.espressif/v6.0/esp-idf/components/fatfs/Kconfig:2…    
+    'default 0' is not a valid bool value (only 'y' and 'n' are allowed).       
+    Value is treated as 'n'.                                                    
+   ──────────────────────────────────────────────────────────────────────────   
+  Disabled Symbols/Choices With User-Set Value                                  
+   ──────────────────────────────────────────────────────────────────────────   
+    * ESP_WIFI_ENHANCED_LIGHT_SLEEP (defined at                                 
+    /Users/saravanakumar/.espressif/v6.0/esp-idf/components/esp_wifi/Kconfi…    
+    with user-set value y from                                                  
+    /var/folders/t8/zz_lx8kj3nnd96q9v847k00m0000gn/T/kconfgen_tmp9xgxd63l       
+   ──────────────────────────────────────────────────────────────────────────   
+ ────────────────────────────────────────────────────────────────────────────── 
+CMake Warning at /Users/saravanakumar/.espressif/v6.0/esp-idf/tools/cmake/component_validation.cmake:122 (message):
+  Private include directory
+  '/Users/saravanakumar/Documents/esp32_c6_wifi_light/firmware/main' belongs
+  to component main but is being used by component lighting_control.  It is
+  recommended to define the component dependency for lighting_control on the
+  component main, i.e.  'idf_component_register(...  PRIV_REQUIRES main)' in
+  the CMakeLists.txt of lighting_control, and specify the included directory
+  as idf_component_register(...  PRIV_INCLUDE_DIRS <dir relative to
+  component>) in the CMakeLists.txt of component main.
+Call Stack (most recent call first):
+  /Users/saravanakumar/.espressif/v6.0/esp-idf/tools/cmake/component_validation.cmake:147 (__component_validation_check_include_dirs)
+  /Users/saravanakumar/.espressif/v6.0/esp-idf/CMakeLists.txt:349 (__component_validation_run_checks)
+
+

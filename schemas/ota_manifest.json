@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "Canonical source: docs/smart-led-bulb-spec.md §9.3 — DO NOT MODIFY independently. Update spec first, then update this file and re-derive manifest_parser.c validation logic.",
+  "title": "OTAManifest",
+  "type": "object",
+  "required": [
+    "manifestVersion",
+    "hardwareRevision",
+    "firmwareVersion",
+    "minBootloaderVersion",
+    "imageSha256",
+    "imageSizeBytes",
+    "signature"
+  ],
+  "properties": {
+    "manifestVersion": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "hardwareRevision": {
+      "type": "string",
+      "description": "e.g. PCB-REVB"
+    },
+    "firmwareVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "minBootloaderVersion": {
+      "type": "string"
+    },
+    "imageSha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "imageSizeBytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "signature": {
+      "type": "string",
+      "description": "Base64-encoded ECDSA P-256 signature over the image SHA-256 hash"
+    },
+    "releaseNotesUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "mandatory": {
+      "type": "boolean",
+      "description": "If true, app/cloud must force update (e.g. critical security patch)"
+    }
+  }
+}
